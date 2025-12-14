@@ -1,0 +1,28 @@
+﻿
+body {
+    background-color: forestgreen;
+    text-align: center;
+}
+
+image {
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#floating-lion {
+    float: right;
+    width: 200px;
+}
+
+#float-elephant {
+    float: right;
+    width: 400px;
+}
+
+#floating-tiger {
+    float: right;
+    width: 400px;
+}
+#elephent2{
+    width: 400px;
+}
